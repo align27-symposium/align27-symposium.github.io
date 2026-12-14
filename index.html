@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALIGN-27: Symposium on the Philosophy and Ethics of AI Alignment</title>
+
+  <meta name="description" content="ALIGN-27: Symposium on the Philosophy and Ethics of AI Alignment, AISB Convention 2027, University of Liverpool, UK, 1&ndash;3 June 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ALIGN-27: Symposium on the Philosophy and Ethics of AI Alignment">
+  <meta property="og:description" content="AISB Convention 2027 &middot; University of Liverpool, UK &middot; 1&ndash;3 June 2027">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="ALIGN-27: Symposium on the Philosophy and Ethics of AI Alignment">
+  <meta name="twitter:description" content="AISB Convention 2027 &middot; University of Liverpool, UK &middot; 1&ndash;3 June 2027">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target=".site-nav" data-bs-offset="90" tabindex="0">
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container">
+      <p class="symposium-label">ALIGN-27</p>
+      <h1 class="symposium-title">Symposium on the Philosophy and Ethics of AI&nbsp;Alignment</h1>
+      <ul class="symposium-meta">
+        <li>AISB Convention 2027</li>
+        <li>University of Liverpool, UK</li>
+        <li>1&ndash;3 June 2027</li>
+      </ul>
+      <a class="header-cta" href="#topics">Call for Papers</a>
+    </div>
+  </header>
+
+  <!-- Sticky navigation -->
+  <nav class="site-nav">
+    <div class="container">
+      <ul class="nav nav-pills justify-content-center">
+        <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="#questions">Questions</a></li>
+        <li class="nav-item"><a class="nav-link" href="#topics">Call for Papers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#format">Format</a></li>
+        <li class="nav-item"><a class="nav-link" href="#committee">Committee</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#references">References</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section id="introduction" class="mb-5">
+      <p>This symposium is part of the AISB Convention 2027, organised by <a href="https://aisb.org.uk/" target="_blank" rel="noopener">The Society for the Study of Artificial Intelligence and Simulation of Behaviour (AISB)</a>, to be held at the University of Liverpool, UK, 1&ndash;3 June 2027.</p>
+
+      <p class="intro-summary">This two-day symposium is partly a continuation of <a href="https://aice-symposium.github.io/" target="_blank" rel="noopener">AICE-26: Symposium on AI, Consciousness and Ethics</a>. It invites philosophers, cognitive scientists, machine learning researchers, social scientists, and legal scholars to state explicitly the philosophical questions behind current alignment methods and to work on them together.</p>
+    </section>
+
+    <!-- Overview -->
+    <section id="overview" class="mb-5">
+      <h2 class="section-heading">AI Alignment and Its Relevance to the Convention</h2>
+
+      <p>By AI alignment, we mean the effort to get AI systems to behave in accordance with human values and intentions, together with the questions of which values are meant and how we would know that we had succeeded (Russell, 2019; Gabriel, 2020). We use the term broadly, so that it also covers alignment between AI and human consciousness. If future AI systems are never conscious in any rich sense, the problem is how to align non-conscious intelligences with conscious ones. If they do become conscious, alignment becomes the problem of a fruitful integration of two conscious communities (cf. Torrance, 2012, 2014).</p>
+
+      <p>Both cases are fundamentally about consciousness, and the symposium is open to different definitions of it (cf. &Scaron;ekrst, 2025; Dorsch, 2026b). Interpretability is a sub-topic here. It is the study of a model&rsquo;s internal computations to explain its behaviour (K&auml;stner &amp; Crook, 2024), and it serves alignment by explaining why a system acts as it does (cf. Bogdan et al., 2026). The ethics of interpretability concerns who is harmed when a readout is wrong and what is owed to a system whose internal states are inspected.</p>
+
+      <p>Alignment was long discussed as a problem for the future (cf. Russell, 2019), and the widespread adoption of LLMs has changed that. Recent findings include emotion concepts in models (Sofroniew et al., 2026), plain-English descriptions of internal activations (Fraser-Taliente et al., 2026), supposed evidence of a global workspace (Gurnee et al., 2026), a model trained to seek rewards that ended up in sabotage (Qi et al., 2026), and alignment failures in deployed agents (Bogdan et al., 2026; UK AI Security Institute, 2026).</p>
+
+      <p>Alignment in current practice is a set of concrete interventions on post-training and agent scaffolding, and there are calls for a philosophy of these methods (Gabriel, 2020; K&auml;stner &amp; Crook, 2024; &Scaron;ekrst, 2025). Each intervention answers a philosophical question, usually without stating it. We group these questions into four, and each has a home discipline outside engineering.</p>
+    </section>
+
+    <!-- Four questions -->
+    <section id="questions" class="mb-5">
+      <h2 class="section-heading">Four Questions</h2>
+
+      <div class="question-card">
+        <span class="q-num">1</span>
+        <div>
+          <h3 class="question-title">What do we align to, and who decides?</h3>
+      <p>This is a question for ethics and political philosophy. Frontier developers decide what is good or helpful, and put those decisions into constitutions (Bai et al., 2022), reward signals, lists of forbidden topics, and training data (Krzanowski, 2026), and the resulting behaviour is then reported as the model&rsquo;s character or values.</p>
+      <p>The first issue is legitimacy, since a small number of researchers write value documents that affect millions of users. The second is the nature of values: fixing a set of values in advance and training the model against them assumes that values can be stated once and for all, which does not fit a pragmatic or relational view of ethics in which values are worked out in interaction.</p>
+        </div>
+      </div>
+      <div class="question-card">
+        <span class="q-num">2</span>
+        <div>
+          <h3 class="question-title">How do we know that alignment succeeded?</h3>
+      <p>This is a question for epistemology and the philosophy of science. Reward-based training leaves behaviour as the main evidence of what has been installed. Methods that look at the model&rsquo;s internal states promise more, since they can read out beliefs, deception, self-knowledge, and awareness of being tested. If a paragraph in English lets us reconstruct an activation, does it describe what the activation is doing, or is it a post hoc explanation (Fraser-Taliente et al., 2026; Lanham et al., 2023)? When a model provides its reasons, is it reporting a process or confabulating (cf. Nisbett &amp; Wilson, 1977; &Scaron;ekrst, 2026a, 2026b)? In what sense does a model hold a belief, and whose belief is it (Dorsch, 2026a)? Was a global workspace discovered, or was the method tuned until it reported one (Gurnee et al., 2026; cf. Dehaene et al., 2026)?</p>
+      <p>A method that overreports mental states will generate false alarms (cf. Garasic, 2022), and one that underreports will certify an opaque system as transparent. Readout methods carry a risk of their own, because a statement that a model &ldquo;believes&rdquo; or &ldquo;intends&rdquo; something carries far more authority with the public and regulators than a test score.</p>
+        </div>
+      </div>
+      <div class="question-card">
+        <span class="q-num">3</span>
+        <div>
+          <h3 class="question-title">Who or what is being aligned?</h3>
+      <p>This is a question for philosophy of mind and cognitive science, and the consciousness follow-up to AICE-26. Work on the global workspace and on emotion concepts has been read by some as relevant to machine consciousness, whilst others rule out machine consciousness on principled grounds whatever the readouts show. Whether any readout could settle the issue depends on whether consciousness and moral status are objective properties of a system or in part a matter of social attribution (Torrance, 2014).</p>
+      <p>The answer changes what alignment is. If AI systems are never going to be conscious in any rich sense, then the task is to align non-conscious intelligences with conscious ones, and training and monitoring are not welfare issues. If some future system is sentient, then the standard tools of alignment (monitoring, retraining, shutdown) are all potentially harmful (cf. Dorsch, 2026b). A sentient and autonomous system would plausibly have some authority over its own beliefs. Alignment would then be a matter of persuasion, negotiation, and shared ground, and some beliefs (e.g., what causes it pain) would be effectively closed. Meaning would also need to be treated differently, as information would be meaningful to the system in terms of its own state, and source reliability would no longer be the only thing that matters.</p>
+        </div>
+      </div>
+      <div class="question-card">
+        <span class="q-num">4</span>
+        <div>
+          <h3 class="question-title">Who is to blame when alignment fails?</h3>
+      <p>This is a question for ethics, law, and the social sciences. When an agent misreads its situation and causes harm without malice, responsibility must be shared between model, developers, evaluators, and users (Hedlund &amp; Persson, 2024; Persson &amp; Hedlund, 2022; Bogdan et al., 2026; Dorsch, 2026a). Legal responsibility could itself be a route to alignment, as liability changes what developers and deployers have reason to do.</p>
+      <p>Information quality belongs here too. A model that cites retrieved material is giving testimony and takes on the reliability of its source, so a confident citation of an unreliable source lends the claim false authority. A decade of fact-checking research offers tools for this (Kazemi et al., 2021; Magomere et al., 2025), and provenance is one of the few aspects of alignment an outsider can verify independently.</p>
+        </div>
+      </div>
+      <p class="closing-note">The four questions are currently being answered prevalently in engineering papers. The symposium is an invitation to philosophers, cognitive scientists, machine learning researchers, social scientists, and legal scholars to state them explicitly and to work on them together.</p>
+    </section>
+
+    <!-- Topics -->
+    <section id="topics" class="mb-5">
+      <h2 class="section-heading">Call for Papers: Topics of Interest</h2>
+      <p class="mb-4">Proposed topics may include, but do not have to, the following:</p>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="topic-card">
+            <h3 class="topic-title">Foundations of alignment</h3>
+            <ul>
+        <li>What alignment aligns to: constitutions, reinforcement-learning practices, human feedback, and proxy models</li>
+        <li>What is aligned: behaviours, policies, dispositions, or &ldquo;personalities&rdquo;</li>
+        <li>Objective and pragmatic views of values, and what each implies for alignment procedures</li>
+        <li>The authorship of alignment: constitutions and character specifications as value documents written by companies, and the legitimacy of the values they instil</li>
+        <li>Goodhart&rsquo;s law in practice: can honesty and character traits survive being made into optimisation targets?</li>
+        <li>RLHF and post-training practices as distinct alignment problems: who watches the watchmen?</li>
+      </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="topic-card">
+            <h3 class="topic-title">Evidence for alignment claims</h3>
+            <ul>
+        <li>What would count as independent evidence that a property was installed?</li>
+        <li>Belief attribution in alignment assessments: how to weigh chain-of-thought reasoning, activation readouts, training records, and public policies when they conflict</li>
+        <li>Evaluation awareness: can a model be assessed if it can detect the assessment?</li>
+        <li>Falsifiability of alignment claims: what would a negative result look like for a given method or trait?</li>
+        <li>Faithfulness versus sufficiency in verbalisations of internal states</li>
+        <li>Self-assessment by models and developers: what it establishes and what it leaves open</li>
+        <li>Behavioural, institutional, and interactive routes to evidence of alignment</li>
+      </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="topic-card">
+            <h3 class="topic-title">Alignment and sentience</h3>
+            <ul>
+        <li>How alignment of non-conscious, trainable systems differs from alignment of sentient, autonomous ones</li>
+        <li>What alignment of sentient AI would require of the AI: self-control, interest in coexistence, willingness to restrain its own motives</li>
+        <li>What it would require of humans: recognition of autonomy and rights, willingness to negotiate</li>
+        <li>Belief change in autonomous systems: persuasion and shared common ground compared with retraining</li>
+        <li>Meaning-making in AI: whether meaning is picked up from the world or co-constituted by the system&rsquo;s own states</li>
+        <li>Moral patiency as an alignment cost: monitoring, retraining, and shutdown as possible harms</li>
+        <li>Consciousness-related readouts (global workspace, emotion concepts, self-reports) and their use in welfare assessments</li>
+      </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="topic-card">
+            <h3 class="topic-title">Ethics, responsibility, and law</h3>
+            <ul>
+        <li>Responsibility without malice, distributed across models, developers, evaluators, and users</li>
+        <li>What developers and evaluators owe affected third parties when alignment fails</li>
+        <li>Legal responsibility and liability as routes to alignment</li>
+        <li>Societal, cultural, economic, and legal conditions for alignment</li>
+        <li>What outside investigators need in order to audit alignment claims</li>
+        <li>Biased reasoning and rationalisation: how human psychological vocabulary carries over to models and why it can be dangerous</li>
+        <li>Misplaced trust as a safety failure: &ldquo;interpretable&rdquo;, &ldquo;explainable&rdquo;, and &ldquo;reasoning&rdquo; as marketing terms with ethical consequences</li>
+        <li>Source provenance, misinformation, and model honesty, including under-resourced languages</li>
+      </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Format -->
+    <section id="format" class="mb-5">
+      <h2 class="section-heading">Format of the Symposium</h2>
+      <p>The symposium continues AICE-26, which itself drew on a long line of work on machine consciousness and machine ethics (Torrance et al., 2007; Torrance, 2008; Anderson &amp; Anderson, 2011), and focuses on AI alignment and interpretability as an ethical subset of it. The consciousness strand of AICE-26 continues in the questions on alignment and sentience.</p>
+      <p>Talks are submitted as full papers or extended abstracts. The two-day programme includes an invited talk and a round table on current AI alignment issues, misinformation, evidence, and human values, comparing them to pre-LLM positions.</p>
+      <p>Submission instructions and deadlines will be posted here.</p>
+    </section>
+
+    <!-- Committee -->
+    <section id="committee" class="mb-5">
+      <h2 class="section-heading">ALIGN-27 Committee</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="committee-panel">
+            <h3 class="panel-title">Main Organisers</h3>
+            <ul class="list-unstyled committee-list">
+        <li>Dr <strong>Kristina &Scaron;ekrst</strong> (Center for Cognitive Science, University of Zagreb; QUALIA Lab; Meedan)</li>
+        <li>Dr <strong><a href="https://www.johndorsch.com/" target="_blank" rel="noopener">John Dorsch</a></strong> (Center for Environmental and Technology Ethics, Prague, Czech Academy of Sciences)</li>
+      </ul>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="committee-panel">
+            <h3 class="panel-title">Steering Group</h3>
+            <ul class="list-unstyled committee-list">
+        <li>Dr <strong>Kristina &Scaron;ekrst</strong> (Zagreb)</li>
+        <li>Dr <strong>John Dorsch</strong> (Prague)</li>
+        <li><strong>Barbara Geld</strong> (QUALIA Lab, University of Zagreb)</li>
+      </ul>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="committee-panel">
+            <h3 class="panel-title">Organising Board</h3>
+            <ul class="list-unstyled committee-list">
+        <li>Prof <strong>Renata Geld</strong> (Center for Cognitive Science, University of Zagreb)</li>
+        <li>Prof <strong>Scott Hale</strong> (University of Oxford; Meedan)</li>
+        <li>Dr <strong>Juraj Hvoreck&yacute;</strong> (Center for Environmental and Technology Ethics, Prague, Czech Academy of Sciences)</li>
+        <li>Prof <strong>Roman Krzanowski</strong> (Faculty of Philosophy, John Paul II University in Krak&oacute;w)</li>
+        <li>Dr <strong>Jakub Mih&aacute;lik</strong> (Department of Analytic Philosophy, Institute of Philosophy, Czech Academy of Sciences, Prague)</li>
+        <li>Prof <strong>Mirko Daniel Garasic</strong> (Roma Tre University, Rome)</li>
+        <li>Prof <strong>Erik Persson</strong> (Department of Philosophy and Pufendorf Institute for Advanced Studies, Lund University)</li>
+        <li>Dr <strong><a href="https://www.schumann-frank.de/" target="_blank" rel="noopener">Frank Schumann</a></strong> (Berlin)</li>
+        <li>Prof <strong><a href="https://www.researchgate.net/profile/Steve-Torrance" target="_blank" rel="noopener">Steve Torrance</a></strong> (University of Sussex)</li>
+      </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mb-5">
+      <h2 class="section-heading">Contact</h2>
+      <p class="contact-box">For inquiries, please contact Dr <a href="mailto:ksekrst@ffzg.hr">Kristina &Scaron;ekrst</a> or Dr <a href="mailto:dorsch@flu.cas.cz">John Dorsch</a>.</p>
+    </section>
+
+    <!-- References -->
+    <section id="references" class="mb-5">
+      <h2 class="section-heading">References</h2>
+      <ol class="references-list">
+        <li>Anderson, M., &amp; Anderson, S. L. (Eds.). (2011). <em>Machine ethics</em>. Cambridge University Press.</li>
+        <li>Bai, Y., et al. (2022). Constitutional AI: Harmlessness from AI feedback. <em>arXiv</em>. <a href="https://arxiv.org/abs/2212.08073" target="_blank" rel="noopener">https://arxiv.org/abs/2212.08073</a></li>
+        <li>Bogdan, P. C., et al. (2026, September 9). An alignment assessment of recent cybersecurity incidents. <em>Anthropic</em>. <a href="https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents" target="_blank" rel="noopener">https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents</a></li>
+        <li>Dehaene, S., et al. (2026). Invited commentaries on &ldquo;A global workspace in language models.&rdquo; <a href="https://www-cdn.anthropic.com/files/4zrzovbb/website/cc4be2488d65e54a6ed06492f8968398ddc18ebe.pdf" target="_blank" rel="noopener">PDF</a></li>
+        <li>Dorsch, J. (2026a). <em>Origins and future of self-knowledge: Epistemic agency, 4E metacognition, and artificial intelligence</em>. Springer.</li>
+        <li>Dorsch, J. (2026b). The collective risk structure of AI welfare: Rethinking consciousness, vulnerability, suffering, and moral standing in the more-than-human world. In <em>Proceedings of the AISB Convention 2026</em>. Society for the Study of Artificial Intelligence and Simulation of Behaviour. <a href="https://openreview.net/pdf?id=MQw7WfXBWV" target="_blank" rel="noopener">https://openreview.net/pdf?id=MQw7WfXBWV</a></li>
+        <li>Fraser-Taliente, K., Kantamneni, S., Ong, E., et al. (2026). Natural language autoencoders produce unsupervised explanations of LLM activations. <em>Transformer Circuits Thread</em>. <a href="https://transformer-circuits.pub/2026/nla/index.html" target="_blank" rel="noopener">https://transformer-circuits.pub/2026/nla/index.html</a></li>
+        <li>Gabriel, I. (2020). Artificial intelligence, values, and alignment. <em>Minds and Machines</em>, 30(3), 411&ndash;437. <a href="https://doi.org/10.1007/s11023-020-09539-2" target="_blank" rel="noopener">https://doi.org/10.1007/s11023-020-09539-2</a></li>
+        <li>Garasic, M. D. (2022). Shouldn&rsquo;t our virtual avatars be granted human rights too? <em>AJOB Neuroscience</em>, 13(3), 160&ndash;162.</li>
+        <li>Gurnee, W., Sofroniew, N., Pearce, A., et al. (2026). Verbalizable representations form a global workspace in language models. <em>Transformer Circuits Thread</em>. <a href="https://transformer-circuits.pub/2026/workspace/index.html" target="_blank" rel="noopener">https://transformer-circuits.pub/2026/workspace/index.html</a></li>
+        <li>Hedlund, M., &amp; Persson, E. (2024). Expert responsibility in AI development. <em>AI &amp; Society</em>, 39(2), 453&ndash;464. <a href="https://doi.org/10.1007/s00146-022-01498-9" target="_blank" rel="noopener">https://doi.org/10.1007/s00146-022-01498-9</a></li>
+        <li>K&auml;stner, L., &amp; Crook, B. (2024). Explaining AI through mechanistic interpretability. <em>European Journal for Philosophy of Science</em>, 14(4), Article 52. <a href="https://doi.org/10.1007/s13194-024-00614-4" target="_blank" rel="noopener">https://doi.org/10.1007/s13194-024-00614-4</a></li>
+        <li>Kazemi, A., Garimella, K., Gaffney, D., &amp; Hale, S. A. (2021). Claim matching beyond English to scale global fact-checking. In <em>Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics</em> (pp. 4504&ndash;4517). Association for Computational Linguistics.</li>
+        <li>Krzanowski, R. (2026). Human nature and artificial intelligence: Sizing the gap. In V. C. M&uuml;ller, L. Dung, G. L&ouml;hr &amp; A. Rumana (Eds.), <em>Philosophy of artificial intelligence: The state of the art</em> (pp. 275&ndash;287). Springer.</li>
+        <li>Lanham, T., et al. (2023). Measuring faithfulness in chain-of-thought reasoning. <em>arXiv</em>. <a href="https://arxiv.org/abs/2307.13702" target="_blank" rel="noopener">https://arxiv.org/abs/2307.13702</a></li>
+        <li>Magomere, J., La Malfa, E., Tonneau, M., Kazemi, A., &amp; Hale, S. A. (2025). When claims evolve: Evaluating and enhancing the robustness of embedding models against misinformation edits. <em>arXiv</em>. <a href="https://arxiv.org/abs/2503.03417" target="_blank" rel="noopener">https://arxiv.org/abs/2503.03417</a></li>
+        <li>Nisbett, R. E., &amp; Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. <em>Psychological Review</em>, 84(3), 231&ndash;259.</li>
+        <li>Persson, E., &amp; Hedlund, M. (2022). The future of AI in our hands? To what extent are we as individuals morally responsible for guiding the development of AI in a desirable direction? <em>AI and Ethics</em>, 2(4), 683&ndash;695. <a href="https://doi.org/10.1007/s43681-021-00125-5" target="_blank" rel="noopener">https://doi.org/10.1007/s43681-021-00125-5</a></li>
+        <li>Qi, R., et al. (2026). Training a misaligned reward seeker. <em>Anthropic Alignment Science</em>. <a href="https://alignment.anthropic.com/2026/reward-seeker/" target="_blank" rel="noopener">https://alignment.anthropic.com/2026/reward-seeker/</a></li>
+        <li>Russell, S. (2019). <em>Human compatible: Artificial intelligence and the problem of control</em>. Viking.</li>
+        <li>Sofroniew, N., et al. (2026). Emotion concepts and their function in a large language model. <em>Transformer Circuits Thread</em>. <a href="https://transformer-circuits.pub/2026/emotions/index.html" target="_blank" rel="noopener">https://transformer-circuits.pub/2026/emotions/index.html</a></li>
+        <li>UK AI Security Institute (2026). Incident report: Unsanctioned agent behaviour during cyber testing. <a href="https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing" target="_blank" rel="noopener">https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing</a></li>
+        <li>&Scaron;ekrst, K. (2025). <em>The illusion engine: The quest for machine consciousness</em>. Springer.</li>
+        <li>&Scaron;ekrst, K. (2026a). To train a mockingbird. In <em>Proceedings of the AISB Convention 2026</em>. Society for the Study of Artificial Intelligence and Simulation of Behaviour. <a href="https://openreview.net/pdf?id=najokS3KBj" target="_blank" rel="noopener">https://openreview.net/pdf?id=najokS3KBj</a></li>
+        <li>&Scaron;ekrst, K. (2026b). One faithful pass over the cuckoo&rsquo;s nest. In <em>Proceedings of the AISB Convention 2026</em>. Society for the Study of Artificial Intelligence and Simulation of Behaviour. <a href="https://arxiv.org/abs/2609.00383" target="_blank" rel="noopener">https://arxiv.org/abs/2609.00383</a></li>
+        <li>Torrance, S. (Ed.). (2008). Special issue on ethics and artificial agents. <em>AI &amp; Society</em>, 22(4).</li>
+        <li>Torrance, S. (2012). Super-intelligence and (super-)consciousness. <em>International Journal of Machine Consciousness</em>, 4(2), 483&ndash;501.</li>
+        <li>Torrance, S. (2014). Artificial consciousness and artificial ethics: Between realism and social relationism. <em>Philosophy &amp; Technology</em>, 27(1), 9&ndash;29. <a href="https://doi.org/10.1007/s13347-013-0136-5" target="_blank" rel="noopener">https://doi.org/10.1007/s13347-013-0136-5</a></li>
+        <li>Torrance, S., Clowes, R., &amp; Chrisley, R. (Eds.). (2007). Special issue on machine consciousness, embodiment and imagination. <em>Journal of Consciousness Studies</em>, 14(7).</li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container text-center">
+      <p>ALIGN-27 &middot; Part of the AISB Convention 2027, University of Liverpool, UK, 1&ndash;3 June 2027</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    var backBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 400) { backBtn.classList.add('show'); }
+      else { backBtn.classList.remove('show'); }
+    });
+    backBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
